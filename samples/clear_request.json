@@ -1,0 +1,103 @@
+{
+  "summary": "Adzuna returned 8 unique listings for this search. This is the observed search result count, not a verified count of every relevant vacancy in the market. Salary was disclosed in 2 of 8 listings (25%).",
+  "insights": [
+    {
+      "finding": "Adzuna returned 8 unique listings for this search. This is the observed search result count, not a verified count of every relevant vacancy in the market.",
+      "confidence": "high",
+      "postings_behind": 8
+    },
+    {
+      "finding": "Salary was disclosed in 2 of 8 listings (25%).",
+      "confidence": "high",
+      "postings_behind": 8
+    },
+    {
+      "finding": "Among 2 listings with comparable INR per year pay, the midpoint median is INR 475,000; the middle 50% is INR 462,500–487,500.",
+      "confidence": "medium",
+      "postings_behind": 2
+    },
+    {
+      "finding": "Top normalized skills by postings: c++ (2), distributed systems (1), node.js (1), llm (1), background processing (1), api (1), rag (1), oracle (1), hibernate (1), java (1).",
+      "confidence": "medium",
+      "postings_behind": 8
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Senior Software Engineer",
+    "salary_band": "INR 462,500–487,500 per year",
+    "currency": "INR",
+    "period": "year",
+    "top_skills": [
+      "c++",
+      "distributed systems",
+      "node.js",
+      "llm",
+      "background processing",
+      "api",
+      "rag",
+      "oracle",
+      "hibernate",
+      "java",
+      "postgresql",
+      "jpa",
+      "spring boot",
+      "restful api",
+      "angular"
+    ],
+    "requested_skill_focus": [],
+    "salary_statistics": {
+      "min": 450000.0,
+      "p25": 462500.0,
+      "median": 475000.0,
+      "p75": 487500.0,
+      "max": 500000.0
+    },
+    "pay_disclosure_share": 0.25
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "Several senior positions are available but limited salary transparency and diverse technology stacks suggest competition for qualified candidates."
+  },
+  "run_notes": {
+    "questions_asked": [
+      "What work mode should I target (remote, hybrid, on-site, or any)? (work_mode: your answer)",
+      "Which skills should I prioritize, or should I consider any skills? (desired_skills: comma-separated list or any)"
+    ],
+    "answers_given": {
+      "work_mode": "on-site",
+      "desired_skills": "any"
+    },
+    "postings_analyzed": 8,
+    "top_employers": [
+      "RECEX",
+      "X-Rite",
+      "Ginesys",
+      "Prismforce",
+      "Veralto",
+      "Practice By Numbers",
+      "AgileEngine"
+    ],
+    "recency": "Posting date available on 8 of 8 listings.",
+    "search_plan": {
+      "title_variants": [
+        "Senior Software Engineer",
+        "Senior Backend Engineer",
+        "Senior Full Stack Engineer"
+      ],
+      "location_query": "Kolkata",
+      "date_range_days": 90,
+      "target_postings": 30
+    },
+    "search_attempts": 3,
+    "search_notes": [
+      "Pass 1: 5 candidates, 5 unique.",
+      "Pass 2: 3 candidates, 7 unique.",
+      "Pass 3: 1 candidates, 8 unique.",
+      "Target 30; found 8 after initial search and up to two broadenings."
+    ],
+    "assumptions": [
+      "Salary quantiles use posting range midpoints in one currency and pay period; no FX conversion.",
+      "Search results must be validated as current live postings in production."
+    ]
+  }
+}

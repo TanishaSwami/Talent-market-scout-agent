@@ -14,8 +14,10 @@ from langgraph.types import interrupt
 from .schemas import Analysis, HiringRequest, Insight, MarketBrief, Posting, PostingSkillEvidence, ScoutState, SearchPlan
 
 load_dotenv()
-llm = ChatGroq(model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"), temperature=0)
-
+llm = ChatGroq(
+    model=os.getenv("GROQ_MODEL", "openai/gpt-oss-120b"),
+    temperature=0,
+    max_tokens=4096,)
 
 def intake(state: ScoutState):
     req = llm.with_structured_output(
@@ -47,7 +49,7 @@ def clarify(state: ScoutState):
     if not req.role:
         questions.insert(0, "What job role should I search for? (role: your answer)")
     elif req.role.strip().casefold() in {"engineer", "developer", "programmer", "analyst", "designer"}:
-        questions.append(f"What kind of {req.role} do you mean (for example, software, civil, or mechanical)? (role: your answer)")
+        questions.append(f"What kind of {req.role} do you mean ? (role: your answer)")
     broad_places = {"texas", "california", "new york", "florida", "united states", "usa", "canada", "india", "uk", "united kingdom"}
     if req.location and req.location.strip().casefold() in broad_places:
         questions.append(f"Should I search all of {req.location}, or a specific city/area? (location: your answer)")
